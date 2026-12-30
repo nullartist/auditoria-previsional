@@ -1,0 +1,62 @@
+{
+  "CPEUM": {
+    "estado": "bloqueado",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+    "error": "<urlopen error [Errno -5] No address associated with hostname>",
+    "fecha": "2026-12-28"
+  },
+  "LSS": {
+    "estado": "bloqueado",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+    "error": "<urlopen error [Errno -5] No address associated with hostname>",
+    "fecha": "2026-12-28"
+  },
+  "LISSSTE": {
+    "estado": "bloqueado",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISSSTE.pdf",
+    "error": "<urlopen error [Errno -5] No address associated with hostname>",
+    "fecha": "2026-12-28"
+  },
+  "LSAR": {
+    "estado": "bloqueado",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSAR.pdf",
+    "error": "<urlopen error [Errno -5] No address associated with hostname>",
+    "fecha": "2026-12-28"
+  },
+  "LINFONAVIT": {
+    "estado": "bloqueado",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LINFONAVIT.pdf",
+    "error": "<urlopen error [Errno -5] No address associated with hostname>",
+    "fecha": "2026-12-28"
+  },
+  "LFT": {
+    "estado": "bloqueado",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+    "error": "<urlopen error [Errno -5] No address associated with hostname>",
+    "fecha": "2026-12-28"
+  },
+  "LFTSE": {
+    "estado": "bloqueado",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFTSE.pdf",
+    "error": "<urlopen error [Errno -5] No address associated with hostname>",
+    "fecha": "2026-12-28"
+  },
+  "LISR": {
+    "estado": "bloqueado",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
+    "error": "<urlopen error [Errno -5] No address associated with hostname>",
+    "fecha": "2026-12-28"
+  },
+  "CFF": {
+    "estado": "bloqueado",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf",
+    "error": "<urlopen error [Errno -5] No address associated with hostname>",
+    "fecha": "2026-12-28"
+  },
+  "LUMA": {
+    "estado": "bloqueado",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LDVUMA.pdf",
+    "error": "<urlopen error [Errno -5] No address associated with hostname>",
+    "fecha": "2026-12-28"
+  }
+}

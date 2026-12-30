@@ -1,0 +1,312 @@
+{
+  "aviso": "Las tensiones con estado «indicio» salen de fragmentos de fuentes oficiales (Cámara de Diputados, DOF, STPS, Semanario Judicial) leídos por búsqueda web el 2026-12-28; falta leer el texto completo y vigente. Las que siguen «por_verificar» son hipótesis sin fuente. El estado «comprobado» exige el texto oficial completo y la evidencia anotada. «auditar_mx.py casos» comprueba solo que cada artículo citado exista en el corpus descargado.",
+  "estados": [
+    "por_verificar",
+    "indicio",
+    "comprobado",
+    "descartado"
+  ],
+  "tipos": [
+    "antinomia",
+    "laguna",
+    "transicion",
+    "indexacion",
+    "interpretacion",
+    "remision"
+  ],
+  "casos": [
+    {
+      "id": "mx-01-pension-generacion-transicion",
+      "titulo": "Pensión de quien cotizó antes y después del 1 de julio de 1997",
+      "situacion": "Una persona empezó a cotizar al IMSS en 1990 y sigue activa. Quiere saber con qué ley se pensiona, cuántas semanas necesita y cómo se calcula.",
+      "leyes": [
+        {
+          "ley": "LSS",
+          "articulos": [
+            "154",
+            "162"
+          ],
+          "papel": "Régimen vigente: cesantía en edad avanzada, vejez y semanas de cotización."
+        },
+        {
+          "ley": "LSS73",
+          "articulos": [],
+          "papel": "Régimen anterior; la persona puede optar por él según los transitorios de la Ley de 1995."
+        },
+        {
+          "ley": "LSAR",
+          "articulos": [],
+          "papel": "Cuentas individuales (Afore) y retiros."
+        }
+      ],
+      "tensiones": [
+        {
+          "tipo": "transicion",
+          "estado": "indicio",
+          "descripcion": "La reforma del DOF 16-12-2020 fija en su transitorio 750 semanas para los arts. 154 y 162 y la pensión garantizada del art. 170, con aumento de 25 semanas por año hasta llegar en 2031 a las del texto permanente (1,000 semanas en el art. 162). Los requisitos cambian cada año, y quien opta por la ley de 1973 sigue otro régimen. Hay que fijar la fecha de cada trámite.",
+          "comprobar_con": "Transitorios del decreto de 2020 y texto vigente de los arts. 154, 162 y 170 LSS.",
+          "fuentes": [
+            "https://www.diputados.gob.mx/LeyesBiblio/ref/lss/LSS_ref25_16dic20.pdf",
+            "https://dof.gob.mx/nota_detalle_popup.php?codigo=5607729"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mx-02-umas-vs-salario-minimo",
+      "titulo": "Pensión y topes calculados en UMA o en salario mínimo",
+      "situacion": "El salario mínimo crece más rápido que la UMA. Una pensión, un tope de cotización o una exención fiscal, según se mida con una u otra, da montos distintos.",
+      "leyes": [
+        {
+          "ley": "CPEUM",
+          "articulos": [
+            "123"
+          ],
+          "papel": "Desindexación: el salario mínimo deja de ser unidad de cuenta."
+        },
+        {
+          "ley": "LUMA",
+          "articulos": [],
+          "papel": "Define la UMA y su actualización anual."
+        },
+        {
+          "ley": "LSS",
+          "articulos": [
+            "27"
+          ],
+          "papel": "Salario base de cotización y topes."
+        },
+        {
+          "ley": "LISR",
+          "articulos": [
+            "93"
+          ],
+          "papel": "Exención de pensiones expresada en veces la UMA."
+        }
+      ],
+      "tensiones": [
+        {
+          "tipo": "indexacion",
+          "estado": "indicio",
+          "descripcion": "La desindexación (DOF 27-01-2016) no sustituye de forma automática el salario mínimo por la UMA. Los tribunales resuelven caso por caso y llegan a resultados opuestos: un tribunal colegiado usa el salario mínimo para la prima de antigüedad (arts. 162, 485 y 486 LFT) y se reporta un criterio que usa UMA para el tope de la pensión del ISSSTE. Una misma persona puede recibir montos distintos según la ley y el tribunal.",
+          "comprobar_con": "Texto de las tesis en el Semanario Judicial (la segunda fuente es un despacho privado, no oficial) y jurisprudencia vigente sobre pensiones IMSS e ISSSTE.",
+          "fuentes": [
+            "https://sjfsemanal.scjn.gob.mx/detalle/tesis/2032324",
+            "https://www.abolawlex.com/post/pensi%C3%B3n-imss-debe-calcularse-con-uma-o-salario-m%C3%ADnimo-an%C3%A1lisis-legal-y-criterios-de-la-suprema-co"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mx-03-imss-e-issste",
+      "titulo": "Persona que cotizó en el IMSS y luego trabajó para el Estado",
+      "situacion": "Una persona trabajó diez años en el sector privado y quince en una dependencia federal. Quiere sumar el tiempo para pensionarse.",
+      "leyes": [
+        {
+          "ley": "LSS",
+          "articulos": [],
+          "papel": "Cotización en el sector privado."
+        },
+        {
+          "ley": "LISSSTE",
+          "articulos": [],
+          "papel": "Cotización en el servicio público; transitorios de la reforma de 2007."
+        },
+        {
+          "ley": "LFTSE",
+          "articulos": [],
+          "papel": "Relación laboral con el Estado (Apartado B)."
+        },
+        {
+          "ley": "CPEUM",
+          "articulos": [
+            "123"
+          ],
+          "papel": "Apartado A (privado) y apartado B (servicio público)."
+        }
+      ],
+      "tensiones": [
+        {
+          "tipo": "laguna",
+          "estado": "indicio",
+          "descripcion": "La suma de periodos solo funciona por portabilidad y con condiciones: según una guía privada que cita un procedimiento interno del IMSS, aplica a retiro, cesantía y vejez, y del lado ISSSTE solo a quien está en cuentas individuales. Quien se quedó en el régimen del décimo transitorio de 2007 queda fuera. El decreto del DOF 31-03-2007 daba opción entre ese régimen y el bono de pensión. Las reglas de equivalencia (52 semanas por año) y la exclusión no están en el texto de la ley que cita la guía, lo que puede dejar un vacío.",
+          "comprobar_con": "Texto de la Ley del ISSSTE y de sus transitorios, y las reglas de portabilidad del DOF. La segunda fuente es privada y no oficial.",
+          "fuentes": [
+            "https://dof.gob.mx/nota_detalle_popup.php?codigo=5010444",
+            "https://mexicotramitacion.mx/afore-pensiones/homologar-semanas-issste-imss/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mx-04-subcontratacion",
+      "titulo": "Trabajo subcontratado y responsabilidad por cuotas",
+      "situacion": "Una empresa contrata personal por medio de un tercero. El IMSS descubre que las cuotas se pagaron sobre un salario menor al real.",
+      "leyes": [
+        {
+          "ley": "LFT",
+          "articulos": [],
+          "papel": "Prohibición de subcontratación de personal y servicios especializados (reforma de 2021)."
+        },
+        {
+          "ley": "LSS",
+          "articulos": [
+            "15"
+          ],
+          "papel": "Obligaciones del patrón."
+        },
+        {
+          "ley": "LINFONAVIT",
+          "articulos": [],
+          "papel": "Aportaciones de vivienda."
+        },
+        {
+          "ley": "CFF",
+          "articulos": [],
+          "papel": "Cobro de créditos fiscales y responsabilidad solidaria."
+        }
+      ],
+      "tensiones": [
+        {
+          "tipo": "remision",
+          "estado": "indicio",
+          "descripcion": "La reforma del DOF 23-04-2021 prohíbe la subcontratación de personal y solo permite servicios u obras especializados con registro en el padrón de la STPS (art. 15 LFT). Impone responsabilidad solidaria a quien contrata con un incumplidor de seguridad social. La misma reforma toca la LSS, la Ley del INFONAVIT y la LFTSE, por lo que conviene cruzar sus remisiones.",
+          "comprobar_con": "Decreto de 2021 y salida de «auditar_mx.py remisiones».",
+          "fuentes": [
+            "https://www.diputados.gob.mx/LeyesBiblio/ref/lft/LFT_ref35_23abr21.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mx-05-plataformas-digitales",
+      "titulo": "Repartidor o conductor de plataforma digital",
+      "situacion": "Una persona recibe pedidos por una aplicación. Necesita saber si tiene seguridad social y desde qué ingreso.",
+      "leyes": [
+        {
+          "ley": "LFT",
+          "articulos": [],
+          "papel": "Capítulo de trabajo en plataformas digitales (reforma de diciembre de 2024)."
+        },
+        {
+          "ley": "LSS",
+          "articulos": [],
+          "papel": "Aseguramiento obligatorio de personas trabajadoras de plataformas."
+        },
+        {
+          "ley": "LISR",
+          "articulos": [],
+          "papel": "Retenciones y tratamiento fiscal de ingresos por plataforma."
+        }
+      ],
+      "tensiones": [
+        {
+          "tipo": "interpretacion",
+          "estado": "indicio",
+          "descripcion": "El art. 291-C LFT (DOF 24-12-2024) define como persona trabajadora de plataforma a quien genera al menos un salario mínimo mensual de la Ciudad de México. Quien no llega es independiente. Según la STPS, el IMSS cubre riesgos de trabajo en cada viaje sin importar el ingreso, pero los demás seguros y el crédito INFONAVIT dependen del umbral. El estatus laboral cambia mes a mes.",
+          "comprobar_con": "Texto vigente de los arts. 291-A a 291-N LFT y de la LSS en la materia.",
+          "fuentes": [
+            "https://www.diputados.gob.mx/LeyesBiblio/ref/lft/LFT_ref49_24dic24.pdf",
+            "https://www.gob.mx/stps/documentos/informacion-general-de-la-reforma-en-materia-de-trabajo-en-plataformas-digitales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mx-06-trabajo-del-hogar",
+      "titulo": "Persona trabajadora del hogar",
+      "situacion": "Una persona trabaja en una casa particular sin contrato escrito. Pregunta si el patrón debe inscribirla al IMSS.",
+      "leyes": [
+        {
+          "ley": "LFT",
+          "articulos": [],
+          "papel": "Capítulo de trabajadores domésticos y su reforma."
+        },
+        {
+          "ley": "LSS",
+          "articulos": [],
+          "papel": "Aseguramiento obligatorio o por programa piloto."
+        }
+      ],
+      "tensiones": [
+        {
+          "tipo": "laguna",
+          "estado": "indicio",
+          "descripcion": "La Suprema Corte declaró en 2018 inconstitucional excluir a las personas trabajadoras del hogar del régimen obligatorio. El IMSS operó una prueba piloto desde abril 2019 y la reforma a la LSS (DOF 16-11-2022) añadió los arts. 239-A a 239-G. El art. 239-D termina el aseguramiento si no se enteran las cuotas y el 239-F deja a quien trabaja de forma ocasional optar por asegurarse como independiente. La persona queda sin cobertura si la empleadora deja de pagar.",
+          "comprobar_con": "Texto vigente de los arts. 239-A a 239-G LSS y transitorios del decreto de 2022.",
+          "fuentes": [
+            "https://www.diputados.gob.mx/LeyesBiblio/ref/lss/LSS_ref29_16nov22.pdf",
+            "https://www.gob.mx/imss/articulos/trabajadoras-del-hogar-con-mejor-porvenir?idiom=es"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mx-07-viudez-concubinato",
+      "titulo": "Pensión por viudez de una pareja en concubinato o del mismo sexo",
+      "situacion": "Una persona convivió años con su pareja sin casarse. La pareja fallece y solicita la pensión por viudez.",
+      "leyes": [
+        {
+          "ley": "LSS",
+          "articulos": [],
+          "papel": "Beneficiarios de pensión por viudez."
+        },
+        {
+          "ley": "LISSSTE",
+          "articulos": [],
+          "papel": "Beneficiarios de pensión por viudez en el servicio público."
+        },
+        {
+          "ley": "LSS73",
+          "articulos": [],
+          "papel": "Requisitos anteriores para el concubinato."
+        }
+      ],
+      "tensiones": [
+        {
+          "tipo": "antinomia",
+          "estado": "indicio",
+          "descripcion": "La Segunda Sala de la SCJN consideró inconstitucional el art. 131, fracciones I y II, de la Ley del ISSSTE por dar la pensión a la concubina solo si no hay cónyuge supérstite. Un tribunal colegiado consideró inconstitucional exigir cinco años de convivencia (fr. II). El texto de la ley y los criterios judiciales se contradicen. Falta ver si la LSS tiene un requisito análogo.",
+          "comprobar_con": "Texto de las tesis, su vigencia y los artículos equivalentes de la LSS.",
+          "fuentes": [
+            "https://sjfsemanal.scjn.gob.mx/detalle/tesis/2026350",
+            "https://sjf2.scjn.gob.mx/detalle/tesis/2032592"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mx-08-vivienda-y-retiro",
+      "titulo": "Ahorro de vivienda al llegar a la edad de retiro",
+      "situacion": "Una persona nunca usó su crédito de vivienda. Quiere saber qué pasa con la subcuenta de vivienda cuando se pensiona.",
+      "leyes": [
+        {
+          "ley": "LINFONAVIT",
+          "articulos": [],
+          "papel": "Aportaciones y devolución de ahorro."
+        },
+        {
+          "ley": "LSAR",
+          "articulos": [],
+          "papel": "Registro y administración de la subcuenta."
+        },
+        {
+          "ley": "LSS",
+          "articulos": [],
+          "papel": "Retiro, cesantía y vejez."
+        }
+      ],
+      "tensiones": [
+        {
+          "tipo": "antinomia",
+          "estado": "indicio",
+          "descripcion": "El decreto del DOF 30-04-2024 transfiere al Fondo de Pensiones para el Bienestar la subcuenta de vivienda no reclamada, pero un fragmento fija el corte en 70 años (devolución ante el Instituto) y otro en 75 años (Fondo de la Vivienda, art. 192), y ambos excluyen a quien tiene relación laboral activa. Hay que comprobar a qué ley pertenece cada artículo y si los umbrales se contradicen.",
+          "comprobar_con": "Decreto completo de 2024 y texto vigente de la LSAR y de la Ley del INFONAVIT. El fragmento no deja claro a qué ley pertenece cada artículo.",
+          "fuentes": [
+            "https://www.diputados.gob.mx/LeyesBiblio/ref/lsar/LSAR_ref16_30abr24.pdf"
+          ]
+        }
+      ]
+    }
+  ]
+}

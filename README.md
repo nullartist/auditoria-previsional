@@ -57,6 +57,10 @@ Para actualizar el sitio:
 2. Corré `python3 -I armar_sitio.py`.
 3. Hacé commit y push en `../sites/auditoria-previsional`.
 
+## México
+
+La carpeta [`mexico/`](mexico/README.md) adapta la auditoría a la seguridad social mexicana (IMSS, ISSSTE, Afore, INFONAVIT) con fuentes oficiales y casos que muestran qué leyes aplican y dónde chocan.
+
 ## Prompt para otro país
 
 [`prompt.md`](prompt.md) tiene el pedido a Claude Code para repetir la auditoría con otras leyes.
